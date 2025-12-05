@@ -1,0 +1,11 @@
+../Core/Src/flappy.c:98:19:clamp_i	24	static
+../Core/Src/flappy.c:101:13:erase_rect_clamp	40	static
+../Core/Src/flappy.c:111:13:drawBirdImproved	56	static
+../Core/Src/flappy.c:144:13:drawPipeAt	48	static
+../Core/Src/flappy.c:169:13:drawCloudAt	48	static
+../Core/Src/flappy.c:186:16:button_debounced	16	static
+../Core/Src/flappy.c:190:16:button_fast	16	static
+../Core/Src/flappy.c:199:12:circle_rect_collision	40	static
+../Core/Src/flappy.c:213:13:updateGameFast	64	static
+../Core/Src/flappy.c:291:6:flappy_init	32	static
+../Core/Src/flappy.c:328:6:flappy_process	72	static

@@ -1,0 +1,9 @@
+../Core/Src/main.c:79:9:button_up	2
+../Core/Src/main.c:86:9:button_down	2
+../Core/Src/main.c:142:6:menu_draw_cursor	6
+../Core/Src/main.c:170:6:menu_display_init	1
+../Core/Src/main.c:193:6:menu_process	8
+../Core/Src/main.c:222:5:main	6
+../Core/Src/main.c:287:6:SystemClock_Config	3
+../Core/Src/main.c:327:6:init_system	1
+../Core/Src/main.c:348:6:Error_Handler	1

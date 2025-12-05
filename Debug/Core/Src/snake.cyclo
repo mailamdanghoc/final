@@ -1,0 +1,17 @@
+../Core/Src/snake.c:55:6:snake_exit_game	1
+../Core/Src/snake.c:63:6:snake_init	2
+../Core/Src/snake.c:100:6:snake_process	28
+../Core/Src/snake.c:195:13:draw_frame	3
+../Core/Src/snake.c:209:19:cell_pixel_x	1
+../Core/Src/snake.c:214:19:cell_pixel_y	1
+../Core/Src/snake.c:219:13:draw_cell	1
+../Core/Src/snake.c:234:13:clear_cell	1
+../Core/Src/snake.c:239:13:place_food	6
+../Core/Src/snake.c:267:16:cell_equal	3
+../Core/Src/snake.c:271:16:snake_cell_at	4
+../Core/Src/snake.c:279:13:draw_score	1
+../Core/Src/snake.c:288:13:restart_game	4
+../Core/Src/snake.c:319:9:is_button_up	2
+../Core/Src/snake.c:326:9:is_button_down	2
+../Core/Src/snake.c:333:9:is_button_left	2
+../Core/Src/snake.c:340:9:is_button_right	2
